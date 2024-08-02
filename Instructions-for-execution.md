@@ -95,6 +95,7 @@ Once you have set up the development environment, Open the project on VSCode, en
 
 To start the Express server for data streaming, Open a separate terminal in the directory of server.js  run:
 _‘node server.js’_
+
 **DO NOT CLOSE THIS TERMINAL TILL THE END OF YOUR SESSION.**
 [Data values are read for hotspots using this.]
 
@@ -112,3 +113,7 @@ _‘ node server.js ’_
 Play around and interact with the app:
 https://digital-twin-of-ship-hull-corrosion.vercel.app/
 
+
+
+
+### Thank You!
