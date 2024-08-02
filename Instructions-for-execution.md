@@ -18,7 +18,7 @@ These values are read from a CSV file using APIs.
 
 
 ## Clone the repository
-git clone https://github.com/vaishnavickjnvbgk/Digital-Twin-of-Ship-Hull-Corrosion.git
+_' git clone https://github.com/vaishnavickjnvbgk/Digital-Twin-of-Ship-Hull-Corrosion.git '_
 
 ## Setup development environment
 ### VSCode
