@@ -34,25 +34,25 @@ We can also check the version of NPM, npm -v You want to see no error, but inste
 To set up your development environment, you need to perform these one-time installations to ensure the application runs seamlessly.
 
 **React and React DOM:**
-_‘npm install react react-dom’_
+_‘ npm install react react-dom ’_
 
 **React Three Fiber (React bindings for Three.js):**
-_‘npm install @react-three/fiber’_
+_‘ npm install @react-three/fiber ’_
 
 **Drei (a collection of helpers for React Three Fiber):**
-_‘npm install @react-three/drei’_
+_‘ npm install @react-three/drei ’_
 
 **Three.js:**
-_‘npm install three’_
+_‘ npm install three ’_
 
 **Three.js examples (for GLTFLoader and postprocessing passes):**
-_‘npm install three-stdlib’_
+_‘ npm install three-stdlib ’_
 
 **CSS loader (for importing CSS files in JavaScript):**
-_‘npm install style-loader css-loader’_
+_‘ npm install style-loader css-loader ’_
 
 **Optional but recommended: create-react-app (to set up a new React project easily):**
-_‘npm install -g create-react-app’_
+_‘ npm install -g create-react-app ’_
 
 **React: Ensure you have React installed.**
 @react-three/fiber: This is the React renderer for Three.js.
@@ -60,16 +60,16 @@ _‘npm install -g create-react-app’_
 @react-spring/three: This is used for animations and transitions in Three.js.
 
 **React:**
-_‘npm install react react-dom’_
+_‘ npm install react react-dom ’_
 
 **@react-three/fiber**
-_‘npm install @react-three/fiber’_
+_‘ npm install @react-three/fiber ’_
 
 **@react-three/drei:**
-_‘npm install @react-three/drei’_
+_‘ npm install @react-three/drei ’_
 
 **@react-spring/three:**
-_‘npm install @react-spring/three’_
+_‘ npm install @react-spring/three ’_
 
 
 Express: Required to fetch data from the csv file using API’s.
@@ -80,13 +80,13 @@ Papaparse: A powerful CSV library for parsing CSV files.
 Cors: A Node.js package for providing a Connect/Express middleware that can be used to enable CORS with various options.
 
 **Express:**
-_‘npm install express’_
+_‘ npm install express ’_
 
 **Papaparse:**
-_‘npm install papaparse’_
+_‘ npm install papaparse ’_
 
 **Cors:**
-_‘npm install cors’_
+_‘ npm install cors ’_
 
 After running the above command, the Express server is ready to run with the provided code. 
 
@@ -99,15 +99,16 @@ _‘node server.js’_
 [Data values are read for hotspots using this.]
 
 Open a new terminal within VScode and install all dependencies using
-_‘npm install’_
+_‘ npm install ’_
 
 To run the application with local development server:
-_‘npm run dev’_
+_‘ npm run dev ’_
 
 To start the Express server for data streaming, Open a separate terminal in the directory of server.js  run:
-_‘node server.js’_
+_‘ node server.js ’_
 
 
 # Preview 
 Play around and interact with the app:
 https://digital-twin-of-ship-hull-corrosion.vercel.app/
+
