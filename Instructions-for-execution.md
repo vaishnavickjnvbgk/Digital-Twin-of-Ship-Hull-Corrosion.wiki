@@ -54,7 +54,10 @@ _‘ npm install style-loader css-loader ’_
 **Optional but recommended: create-react-app (to set up a new React project easily):**
 _‘ npm install -g create-react-app ’_
 
+***
+
 **React: Ensure you have React installed.**
+
 @react-three/fiber: This is the React renderer for Three.js.
 @react-three/drei: This contains useful helpers for working with react-three-fiber.
 @react-spring/three: This is used for animations and transitions in Three.js.
@@ -72,7 +75,10 @@ _‘ npm install @react-three/drei ’_
 _‘ npm install @react-spring/three ’_
 
 
-Express: Required to fetch data from the csv file using API’s.
+***
+
+**Express: Required to fetch data from the csv file using API’s.**
+
 Path: A Node.js core module for working with file and directory paths.
 FS: A Node.js core module for interacting with the file system.
 FileURLToPath: A Node.js core utility for working with file URLs.
